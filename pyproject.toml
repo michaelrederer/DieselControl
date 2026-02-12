@@ -1,0 +1,17 @@
+[project]
+name = "vevor-ble"
+version = "0.1.0"
+description = "Local BLE control for Vevor/BYD diesel heaters"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Michael"}]
+dependencies = [
+  "bleak>=0.22.3",
+]
+
+[project.scripts]
+vevor-ble = "vevor_ble.cli:main"
+
+[tool.pytest.ini_options]
+addopts = "-q"
