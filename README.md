@@ -15,6 +15,9 @@ cd mobile_app
 flutter pub get
 flutter run
 ```
+OR
+just Download the .apk from the latest release:
+https://github.com/michaelrederer/DieselControl/releases/
 
 ## Android Install (Release APK)
 
